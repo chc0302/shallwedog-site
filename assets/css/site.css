@@ -146,6 +146,8 @@ p{margin:0}
 .custom{background:var(--card); border-radius:28px; padding:26px; box-shadow:var(--shadow); display:grid; gap:14px}
 .custom h2{font-size:clamp(24px,5vw,32px)}
 .custom p{color:var(--sub)}
+.custom .ar-points{margin:0; padding-left:1.1em; color:var(--sub)}
+.custom .ar-points li+li{margin-top:4px}
 .pill{align-self:flex-start; justify-self:start; font-size:13px; font-weight:800; padding:5px 12px; border-radius:999px; background:var(--orange); color:var(--on-orange)}
 
 /* 소식 */
